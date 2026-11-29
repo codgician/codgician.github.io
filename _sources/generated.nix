@@ -16,10 +16,10 @@
   };
   tabler-icons-webfont = {
     pname = "tabler-icons-webfont";
-    version = "3.52.0";
+    version = "3.53.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@tabler/icons-webfont/-/icons-webfont-3.52.0.tgz";
-      sha256 = "sha256-RNKFsvJmuAfMhk4tSoMVUvqOaxs6843UB1AepY37E+4=";
+      url = "https://registry.npmjs.org/@tabler/icons-webfont/-/icons-webfont-3.53.0.tgz";
+      sha256 = "sha256-E474rmcpvkZqLnYeg+zue8nUakPj4+SWQs9oPbp318Y=";
     };
   };
 }
