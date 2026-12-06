@@ -23,10 +23,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-E474rmcpvkZqLnYeg+zue8nUakPj4+SWQs9oPbp318Y=",
+            "sha256": "sha256-VWYY2JKbRE0Um+GDyKrZO8hnhLZ5dZaME0mcC11TFPw=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@tabler/icons-webfont/-/icons-webfont-3.53.0.tgz"
+            "url": "https://registry.npmjs.org/@tabler/icons-webfont/-/icons-webfont-3.55.0.tgz"
         },
-        "version": "3.53.0"
+        "version": "3.55.0"
     }
 }
